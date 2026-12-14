@@ -2,6 +2,7 @@
 
 # EeveeSpotifyReincarnated
 
+[![Use: Swift iOS tweak fork](https://img.shields.io/badge/Use-Swift%20iOS%20tweak%20fork-9A4C17?style=for-the-badge&labelColor=24283B&logo=swift&logoColor=white)](Package.swift)
 ![Platform: iOS](https://img.shields.io/badge/Platform-iOS-6D4292?style=for-the-badge&labelColor=24283B&logo=apple&logoColor=white)
 ![Repository: Fork](https://img.shields.io/badge/Repository-Fork-49566D?style=for-the-badge&labelColor=24283B)
 [![License: GPL-3.0](https://img.shields.io/badge/License-GPL--3.0-49566D?style=for-the-badge&labelColor=24283B)](LICENSE)
