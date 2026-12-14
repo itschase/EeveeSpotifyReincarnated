@@ -2,6 +2,10 @@
 
 # EeveeSpotifyReincarnated
 
+![Platform: iOS](https://img.shields.io/badge/Platform-iOS-6D4292?style=for-the-badge&labelColor=24283B&logo=apple&logoColor=white)
+![Repository: Fork](https://img.shields.io/badge/Repository-Fork-49566D?style=for-the-badge&labelColor=24283B)
+[![License: GPL-3.0](https://img.shields.io/badge/License-GPL--3.0-49566D?style=for-the-badge&labelColor=24283B)](LICENSE)
+
 **Maintainers:** [jaydenjcpy](https://github.com/jaydenjcpy) & [faroukbmiled](https://github.com/faroukbmiled) & [Mod4](https://github.com/M0d-4) <br />
 **Last Update:** `10/5/26` **Spotify Version:** `9.1.88`
 
